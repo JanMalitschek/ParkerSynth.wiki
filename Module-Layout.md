@@ -1,5 +1,6 @@
 # Module Layout
 All available modules follow the same general layout.
+![](https://github.com/JanMalitschek/ParkerSynth/blob/master/Wiki/Images/Module.png)
 
 ## The Interface
 The interface is where all the knobs and sliders are located.
