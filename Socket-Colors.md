@@ -8,7 +8,7 @@ All sockets operate with decimal values so it is encouraged to experiment with u
 ## Value Socket
 ![](https://github.com/JanMalitschek/ParkerSynth/blob/master/Wiki/Images/Socket_Value.png)
 
-Turquoise sockets are very general. They're commonly used by math modules which can operate on any kind of value.
+Value sockets are very general. They're commonly used by math modules which can operate on any kind of value.
 
 ## Audio Signal Socket
 ![](https://github.com/JanMalitschek/ParkerSynth/blob/master/Wiki/Images/Socket_Signal.png)
