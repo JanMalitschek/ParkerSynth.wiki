@@ -33,4 +33,6 @@
 [TransF](https://github.com/JanMalitschek/ParkerSynth/wiki/TransF)
 
 ### Generators
-[TransF](https://github.com/JanMalitschek/ParkerSynth/wiki/Basic-)
+[Basic Generator (Generator)](https://github.com/JanMalitschek/ParkerSynth/wiki/Basic-Generator-(Generator))
+
+[White Noise (Noise)](https://github.com/JanMalitschek/ParkerSynth/wiki/White-Noise)
