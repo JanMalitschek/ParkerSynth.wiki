@@ -10,7 +10,7 @@ Takes in two values and interpolates between them either based on a knob or a co
 **Value** Mix Factor [0.0 - 1.0]
 
 ## Interface
-**Knob** Mix Factor Knob [0.0 - 1.0]
+**Knob** Mix Factor [0.0 - 1.0]
 
 ## Ouputs
 **Value** A mixed with B
