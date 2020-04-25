@@ -31,3 +31,6 @@
 [TransM](https://github.com/JanMalitschek/ParkerSynth/wiki/TransM)
 
 [TransF](https://github.com/JanMalitschek/ParkerSynth/wiki/TransF)
+
+### Generators
+[TransF](https://github.com/JanMalitschek/ParkerSynth/wiki/Basic-)
