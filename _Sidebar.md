@@ -6,14 +6,17 @@
 [Socket Colors](https://github.com/JanMalitschek/ParkerSynth/wiki/Socket-Colors)
 
 ## Modules
+### IO
 [MIDI](https://github.com/JanMalitschek/ParkerSynth/wiki/MIDI)
 
 [Out](https://github.com/JanMalitschek/ParkerSynth/wiki/Out)
 
+### Constants
 [Value](https://github.com/JanMalitschek/ParkerSynth/wiki/Value)
 
 [Range](https://github.com/JanMalitschek/ParkerSynth/wiki/Range)
 
+### Maths
 [Add](https://github.com/JanMalitschek/ParkerSynth/wiki/Add)
 
 [Subtract](https://github.com/JanMalitschek/ParkerSynth/wiki/Subtract)
@@ -23,3 +26,8 @@
 [Divide](https://github.com/JanMalitschek/ParkerSynth/wiki/Divide)
 
 [Mix](https://github.com/JanMalitschek/ParkerSynth/wiki/Mix)
+
+### Transposition
+[TransM](https://github.com/JanMalitschek/ParkerSynth/wiki/TransM)
+
+[TransF](https://github.com/JanMalitschek/ParkerSynth/wiki/TransF)
